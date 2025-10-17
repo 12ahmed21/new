@@ -1,0 +1,46 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root{
+--essential:#1d1d1f;
+--sec-color:#28282b;
+--background-color:#E7F2EF;
+--line-hieght:2px;
+--font-color:white;
+--border-radius:10px;
+--border-color-essential:white;
+} 
+body{
+        background-color:var(--background-color);
+        scroll-behavior: smooth;
+}
+.scroll-up{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 50%;
+    display: flex;
+    border: 2px black solid;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 100;
+    transition: all 0.3s ease-in-out;
+    transform: rotate(-45deg);
+    right: -60px;
+    font-size: 20px;
+    transition: 0.5s;
+    backdrop-filter: blur(5px);
+    & i{
+      color: black;
+    }
+}
+.scroll-up-active{
+    right: 20px;
+}

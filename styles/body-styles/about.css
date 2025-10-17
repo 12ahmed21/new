@@ -1,0 +1,191 @@
+.about{
+        padding-top:80px ;
+}
+.about-line{
+    margin-top:10px ;
+    display: flex;
+    align-items: center;
+& .line{
+    width: 100%;
+    position: absolute;
+    height: var(--line-hieght);
+    background-color: var(--sec-color);
+    z-index: -1;
+}
+& .about-icon{
+    text-align: center;
+    margin: 10px;
+    & p{
+        font-size: 20px;
+           color: var(--sec-color); 
+           background-color: var(--background-color);
+           padding: 10px;
+                   font-size: 60px;
+    font-weight: 300;
+    color: var(--sec-color); 
+            text-transform: uppercase;
+    }
+}
+}
+.about-contaner{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+    /* margin-left:40px ; */
+}
+.cv{
+    margin-top: 20px;
+    text-align: center;
+    & p{
+        font-size: 20px;
+        color: var(--sec-color);
+        margin-bottom: 50px;
+    }
+    & a{
+        font-size: 20px;
+        color: var(--font-color);
+        background-color: var(--sec-color);
+        padding: 20px 40px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px 1px black;
+        transition: all 0.3s ease-in-out;
+        letter-spacing: 10px;
+        font-weight: 100;
+        & i{
+            margin-left: 10px;
+        }
+        &:hover{
+            background-color: var(--essential);
+            box-shadow: 0 0 15px 2px black;
+        }
+    }
+}
+.about-img{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    /* position: absolute; */
+    border-radius:10px ;
+}
+.about-dis{
+    width: 370px;
+    height: 600px;
+    /* background-color: var(--essential); */
+    border-radius:10px ;
+    & p{
+        text-align: center;
+        letter-spacing: 6px;
+        font-size: 25px;
+        color: var(--font-color);
+        padding: 20px;
+        line-height: 1.5;
+        color: var(--essential);
+    }
+}
+.cv-line{
+    margin-top:10px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 120px;
+    & p{
+    margin: 0;
+    background-color: var(--background-color);
+    padding: 0 20px;
+    border-left: 2px solid var(--sec-color);
+    border-right: 2px solid var(--sec-color);
+    border-radius: var(--border-radius);
+    letter-spacing: 4px;
+    }
+& .line{
+    width: 100%;
+    position: absolute;
+    height: var(--line-hieght);
+    background-color: var(--sec-color);
+    z-index: -1;
+}
+}
+
+.education{
+    margin-top: 50px;
+    text-align: center;
+    & h4{
+        font-size: 30px;
+        color: var(--sec-color);
+        letter-spacing: 10px;
+        margin-bottom: 20px;
+        font-weight: 900;
+        text-transform: uppercase;
+    }
+    & .education-imgs{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        & img:nth-child(1){
+            width: 300px;
+            height: 300px;
+            border-radius: var(--border-radius);
+            /* box-shadow: 0 0 10px 1px black; */
+            border: 1px solid var(--sec-color);
+        }
+    }
+}
+    & .education-dis{
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        & p:nth-child(1){
+            font-size: 30px;
+            text-transform: uppercase;
+            color: var(--essential);
+            letter-spacing: 6px;
+            line-height: 1.5;
+            padding: 0 20px;
+        }
+        & p:nth-child(1)::after{
+            content: "";
+            width: 100%;
+            height: 2px;
+            background-color: var(--essential);
+            display: block;
+            margin: 10px auto 20px auto;
+        }
+        & p:nth-child(2){
+            font-size: 20px;
+            color: var(--sec-color);
+            letter-spacing: 1px;
+            line-height: 1.5;
+            padding: 0 20px;
+            text-align:center;
+        }
+    }
+.earth{
+    position: absolute;
+    bottom: -30px;
+    left: 30px;
+    filter: drop-shadow(0 0 1px black);
+    animation: earth-move 90s linear infinite, earth-move2 4s ease-in-out infinite alternate;
+}
+@keyframes earth-move{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes earth-move2{
+    0%{
+        transform: translate(0px,0)
+    }
+    100%{
+        transform: translate(0px,10px)
+    }
+}
